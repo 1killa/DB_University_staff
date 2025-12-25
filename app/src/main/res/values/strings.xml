@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">MyVuzApp</string>
+    <string name="title_activity_main">MyVuzApp</string>
+    <string name="package_name">com.example.vuzapp</string>
+    <string name="custom_url_scheme">com.example.vuzapp</string>
+</resources>
